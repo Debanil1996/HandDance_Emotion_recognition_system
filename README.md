@@ -468,35 +468,96 @@ The final system should:
 # 18. Folder Structure
 
 ```
-DanceEmotionDetection/
-
+HandDance_Emotion_Recognition_Detection/
 │
-├── dataset/
-│   ├── happy/
-│   ├── sad/
-│   ├── angry/
-│   ├── fear/
-│   ├── calm/
+├── README.md
+├── requirements.txt
+├── environment.yml
+├── .gitignore
+├── LICENSE
 │
-├── preprocessing/
+├── configs/
+│   ├── config.yaml
+│   ├── training.yaml
+│   └── inference.yaml
 │
-├── models/
+├── datasets/
+│   ├── raw/
+│   ├── processed/
+│   ├── landmarks/
+│   ├── features/
+│   └── labels/
 │
-├── training/
+├── notebooks/
+│   ├── Dataset_Exploration.ipynb
+│   ├── Feature_Visualization.ipynb
+│   └── Model_Testing.ipynb
 │
-├── inference/
+├── src/
+│   │
+│   ├── data/
+│   │   ├── download_dataset.py
+│   │   ├── preprocess.py
+│   │   ├── create_sequences.py
+│   │   └── dataloader.py
+│   │
+│   ├── pose/
+│   │   ├── pose_detector.py
+│   │   ├── hand_detector.py
+│   │   ├── holistic_detector.py
+│   │   └── visualization.py
+│   │
+│   ├── features/
+│   │   ├── joint_angles.py
+│   │   ├── velocity.py
+│   │   ├── acceleration.py
+│   │   ├── symmetry.py
+│   │   └── feature_vector.py
+│   │
+│   ├── models/
+│   │   ├── lstm.py
+│   │   ├── gru.py
+│   │   ├── transformer.py
+│   │   ├── cnn_lstm.py
+│   │   └── model_factory.py
+│   │
+│   ├── training/
+│   │   ├── train.py
+│   │   ├── evaluate.py
+│   │   ├── metrics.py
+│   │   └── losses.py
+│   │
+│   ├── realtime/
+│   │   ├── webcam.py
+│   │   ├── predictor.py
+│   │   └── fps_counter.py
+│   │
+│   ├── utils/
+│   │   ├── logger.py
+│   │   ├── helpers.py
+│   │   ├── seed.py
+│   │   └── visualization.py
+│   │
+│   └── main.py
 │
-├── utils/
+├── checkpoints/
 │
 ├── outputs/
+│   ├── plots/
+│   ├── predictions/
+│   ├── confusion_matrix/
+│   └── videos/
 │
-├── main.py
+├── reports/
+│   ├── literature_review.md
+│   ├── weekly_logs/
+│   ├── experiments/
+│   └── final_report.md
 │
-├── train.py
-│
-├── predict.py
-│
-└── requirements.txt
+└── tests/
+    ├── test_pose.py
+    ├── test_dataset.py
+    └── test_model.py
 ```
 
 ---
