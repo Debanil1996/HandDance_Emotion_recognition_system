@@ -1,0 +1,6 @@
+#!/Users/debanilguha/Desktop/Projects/HandDance_Emotion_recognition_system/dance_env/bin/python3
+import sys
+from tensorboard.main import run_main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(run_main())

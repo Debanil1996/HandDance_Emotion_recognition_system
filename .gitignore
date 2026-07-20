@@ -218,3 +218,4 @@ __marimo__/
 .streamlit/secrets.toml
 
 setup_project.py
+datasets/raw/

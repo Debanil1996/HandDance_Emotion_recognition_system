@@ -1,0 +1,26 @@
+project:
+  name: Handdance Emotion Recognition System
+
+camera:
+  width: 1280
+  height: 720
+  fps: 30
+
+dataset:
+  sequence_length: 30
+  emotions:
+    - Happy
+    - Sad
+    - Angry
+    - Fear
+    - Neutral
+
+training:
+  batch_size: 32
+  epochs: 100
+  learning_rate: 0.001
+
+model:
+  hidden_size: 128
+  layers: 2
+  dropout: 0.3
